@@ -8,7 +8,7 @@ A demonstration project of a portable weather station that can acquire GPS posit
 
 - **[Adafruit Feather M0 LoRa](https://www.adafruit.com/product/3178)** - Microcontroller with LoRa radio
 - **[Adafruit Ultimate GPS FeatherWing](https://www.adafruit.com/product/3133)** - GPS positioning module
-- **Environmental Sensors** - Temperature, humidity, air pressure, and volatile compound detection
+- **BMP680 Environmental Sensor** - Temperature, humidity, air pressure, and volatile compound detection
 - **58mm Thermal Printer** - For printing QR codes
 
 ## Features
